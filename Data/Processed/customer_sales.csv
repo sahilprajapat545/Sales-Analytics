@@ -1,0 +1,794 @@
+customer_id,customer_name,segment,region,total_sales
+SM-20320,Sean Miller,Home Office,South,25043.05
+TC-20980,Tamara Chand,Corporate,West,19052.218
+RB-19360,Raymond Buch,Consumer,East,15117.338999999998
+TA-21385,Tom Ashbrook,Home Office,East,14595.619999999999
+AB-10105,Adrian Barton,Consumer,West,14473.571
+KL-16645,Ken Lonsdale,Consumer,Central,14175.229
+SC-20095,Sanjit Chand,Consumer,West,14142.334
+HL-15040,Hunter Lopez,Consumer,Central,12873.297999999999
+SE-20110,Sanjit Engle,Consumer,East,12209.438000000002
+CC-12370,Christopher Conant,Consumer,South,12129.072
+TS-21370,Todd Sumrall,Corporate,East,11891.751
+GT-14710,Greg Tran,Consumer,Central,11820.12
+BM-11140,Becky Martin,Consumer,Central,11789.630000000001
+SV-20365,Seth Vernon,Consumer,East,11470.949999999997
+CJ-12010,Caroline Jumper,Consumer,West,11164.973999999998
+CL-12565,Clay Ludtke,Consumer,Central,10880.546
+ME-17320,Maria Etezadi,Home Office,South,10663.728000000003
+KF-16285,Karen Ferguson,Home Office,West,10604.266
+BS-11365,Bill Shonely,Corporate,East,10501.652999999998
+EH-13765,Edward Hooks,Corporate,East,10310.879999999997
+JL-15835,John Lee,Consumer,West,9799.923
+GT-14635,Grant Thornton,Corporate,South,9351.212
+HW-14935,Helen Wasserman,Corporate,West,9300.254
+TB-21400,Tom Boeckenhauer,Consumer,West,9133.99
+PF-19120,Peter Fuller,Consumer,West,9062.863999999998
+CM-12385,Christopher Martinez,Consumer,South,8954.019999999999
+JD-16150,Justin Deggeller,Corporate,Central,8828.030499999999
+JE-15715,Joe Elijah,Consumer,West,8697.842999999999
+LA-16780,Laura Armstrong,Corporate,Central,8673.222
+PK-19075,Pete Kriz,Consumer,Central,8646.934000000001
+DR-12940,Daniel Raglin,Home Office,East,8350.868
+NF-18385,Natalie Fritzler,Consumer,South,8322.826000000001
+KD-16270,Karen Daniels,Consumer,South,8282.358
+NC-18535,Nick Crebassa,Corporate,Central,8241.739
+HM-14860,Harry Marie,Corporate,East,8236.7648
+KD-16495,Keith Dawkins,Corporate,East,8181.2559999999985
+SB-20290,Sean Braxton,Corporate,Central,8057.891
+ZC-21910,Zuschuss Carroll,Consumer,West,8025.706999999999
+JH-15985,Joseph Holt,Consumer,Central,7954.998
+NP-18700,Nora Preis,Consumer,West,7903.182500000001
+AH-10690,Anna Häberlin,Corporate,East,7888.294000000001
+AB-10060,Adam Bellavance,Home Office,East,7755.619999999999
+JE-15610,Jim Epp,Corporate,Central,7754.976
+JW-15220,Jane Waco,Corporate,West,7721.713999999999
+LC-16885,Lena Creighton,Consumer,West,7663.125999999999
+JM-15865,John Murray,Consumer,East,7625.076000000002
+JD-15895,Jonathan Doherty,Corporate,East,7610.863999999999
+PO-18850,Patrick O'Brill,Consumer,East,7473.8282
+MS-17365,Maribeth Schnelling,Consumer,Central,7443.69
+RW-19540,Rick Wilson,Corporate,West,7397.401
+BM-11650,Brian Moss,Corporate,East,7294.185000000001
+PP-18955,Paul Prost,Home Office,South,7252.607999999999
+NW-18400,Natalie Webber,Consumer,West,7234.013999999999
+Dp-13240,Dean percer,Home Office,West,7198.760999999999
+FH-14365,Fred Hopkins,Corporate,East,6987.195999999998
+RH-19510,Rick Huthwaite,Home Office,East,6979.18
+PS-19045,Penelope Sewall,Home Office,South,6843.634
+BB-11545,Brenda Bowman,Corporate,Central,6765.727999999999
+JE-15745,Joel Eaton,Consumer,South,6760.814999999998
+YS-21880,Yana Sorensen,Corporate,South,6720.4439999999995
+AR-10540,Andy Reiter,Consumer,East,6608.448
+DR-12880,Dan Reichenbach,Corporate,Central,6528.033999999999
+GK-14620,Grace Kelly,Corporate,West,6497.27
+JA-15970,Joseph Airdo,Consumer,West,6491.026000000001
+NM-18445,Nathan Mautz,Home Office,East,6459.343999999999
+VD-21670,Valerie Dominguez,Consumer,South,6442.254000000001
+SB-20185,Sarah Brown,Consumer,East,6410.995999999999
+JG-15160,James Galang,Consumer,West,6366.392
+DM-13015,Darrin Martin,Consumer,West,6345.102999999999
+CM-12655,Corinna Mitchell,Home Office,West,6339.5576
+MJ-17740,Max Jones,Consumer,West,6320.746
+BH-11710,Brosina Hoffman,Consumer,West,6255.351000000001
+RL-19615,Rob Lucas,Consumer,South,6234.91
+WB-21850,William Brown,Consumer,East,6160.102000000002
+VW-21775,Victoria Wilson,Corporate,East,6134.038000000001
+SD-20485,Shirley Daniels,Home Office,East,6121.114
+QJ-19255,Quincy Jones,Corporate,Central,6108.338
+AD-10180,Alan Dominguez,Home Office,Central,6106.879999999999
+CB-12025,Cassandra Brandow,Consumer,East,6076.138999999998
+GM-14695,Greg Maxwell,Corporate,West,6049.966000000001
+SC-20380,Shahid Collister,Consumer,West,5992.536
+KH-16690,Kristen Hastings,Corporate,West,5990.799000000001
+RM-19675,Robert Marley,Home Office,South,5979.0960000000005
+KH-16510,Keith Herrera,Consumer,West,5952.859
+BF-11170,Ben Ferrer,Home Office,West,5907.972000000001
+CP-12340,Christine Phan,Corporate,East,5888.275
+BD-11320,Bill Donatelli,Consumer,West,5718.521000000001
+CS-12505,Cindy Stewart,Consumer,South,5690.055
+AM-10705,Anne McFarland,Consumer,South,5664.022
+RB-19795,Ross Baird,Home Office,South,5633.316000000001
+KM-16375,Katherine Murray,Home Office,South,5620.186
+AA-10315,Alex Avila,Consumer,Central,5563.5599999999995
+SM-20950,Suzanne McNair,Corporate,South,5563.392
+NP-18325,Naresj Patel,Consumer,South,5529.62
+AC-10450,Amy Cox,Consumer,Central,5527.846
+MH-18115,Mick Hernandez,Home Office,East,5503.092999999999
+DP-13390,Dennis Pardue,Home Office,Central,5480.724
+EP-13915,Emily Phan,Consumer,Central,5478.060800000001
+YC-21895,Yoseph Carroll,Corporate,West,5454.349999999999
+SP-20620,Stefania Perrino,Corporate,East,5440.3189999999995
+LW-17215,Luke Weiss,Consumer,West,5420.513999999999
+CP-12085,Cathy Prescott,Corporate,East,5402.254000000001
+TS-21205,Thomas Seio,Corporate,East,5371.09
+TT-21460,Tonja Turnell,Home Office,Central,5364.808
+MW-18220,Mitch Webber,Consumer,East,5341.9
+TP-21415,Tom Prescott,Consumer,West,5329.0048
+TW-21025,Tamara Willingham,Home Office,West,5278.826
+DW-13480,Dianna Wilson,Home Office,Central,5271.628
+MW-18235,Mitch Willingham,Corporate,South,5253.876
+HR-14830,Harold Ryan,Corporate,West,5248.787
+SC-20725,Steven Cartwright,Consumer,East,5226.210000000001
+RP-19390,Resi Pölking,Consumer,East,5153.084
+LR-16915,Lena Radford,Consumer,West,5142.892
+MP-18175,Mike Pelletier,Home Office,West,5087.92
+AA-10645,Anna Andreadi,Consumer,East,5086.935000000001
+IL-15100,Ivan Liston,Consumer,West,5040.736
+KL-16555,Kelly Lampkin,Corporate,West,5016.488000000001
+LB-16795,Laurel Beltran,Home Office,Central,4985.6759999999995
+DH-13075,Dave Hallsten,Corporate,South,4932.872
+IM-15070,Irene Maddox,Consumer,West,4930.473999999999
+TT-21070,Ted Trevino,Consumer,West,4915.602000000001
+KM-16720,Kunst Miller,Consumer,West,4909.472000000002
+PO-19180,Philisse Overcash,Home Office,Central,4893.043
+HK-14890,Heather Kirkland,Corporate,South,4877.784000000001
+AJ-10780,Anthony Jacobs,Corporate,South,4867.344000000001
+JK-15730,Joe Kamberova,Consumer,South,4867.200000000001
+AH-10210,Alan Hwang,Consumer,West,4805.344000000001
+DK-13225,Dean Katz,Corporate,East,4802.393999999999
+RA-19915,Russell Applegate,Consumer,Central,4793.543
+SA-20830,Sue Ann Reed,Consumer,Central,4767.3414999999995
+JK-15640,Jim Kriz,Home Office,East,4760.434
+BW-11110,Bart Watters,Corporate,Central,4750.358
+TB-21520,Tracy Blumstein,Consumer,East,4737.486000000001
+GB-14575,Giulietta Baptist,Consumer,East,4716.288
+RB-19465,Rick Bensley,Home Office,Central,4715.466000000001
+ES-14080,Erin Smith,Corporate,South,4657.924000000001
+DB-13270,Deborah Brumfield,Home Office,West,4655.896999999999
+KT-16480,Kean Thornton,Consumer,East,4642.088400000001
+SC-20050,Sample Company A,Home Office,East,4624.571999999999
+EM-14140,Eugene Moren,Home Office,West,4588.436000000001
+DB-13060,Dave Brooks,Consumer,West,4531.646
+AR-10825,Anthony Rawles,Corporate,West,4523.336
+AG-10900,Arthur Gainer,Consumer,West,4510.797
+AJ-10795,Anthony Johnson,Corporate,South,4501.391
+LC-16930,Linda Cazamias,Corporate,Central,4492.946
+SC-20770,Stewart Carmichael,Corporate,South,4492.656999999999
+TP-21130,Theone Pippenger,Consumer,East,4454.0560000000005
+MC-17425,Mark Cousins,Corporate,South,4432.138
+JK-15205,Jamie Kunitz,Consumer,West,4427.142000000001
+KW-16435,Katrina Willman,Consumer,East,4416.5199999999995
+BD-11500,Bradley Drucker,Consumer,Central,4411.243
+AI-10855,Arianne Irving,Consumer,East,4375.786
+SC-20230,Scot Coram,Corporate,Central,4371.958
+EB-13840,Ellis Ballard,Corporate,West,4358.128
+GZ-14470,Gary Zandusky,Consumer,Central,4355.15
+SR-20740,Steven Roelle,Home Office,East,4345.886
+ND-18370,Natalie DeCherney,Consumer,South,4326.139
+MA-17560,Matt Abelman,Home Office,Central,4299.160999999999
+SP-20860,Sung Pak,Corporate,East,4282.94
+DK-12895,Dana Kaydos,Consumer,Central,4282.1759999999995
+RD-19480,Rick Duston,Consumer,West,4272.929999999999
+TC-21295,Toby Carlisle,Consumer,West,4266.812
+AS-10225,Alan Schoenberger,Corporate,East,4260.784
+FH-14275,Frank Hawley,Corporate,Central,4256.272000000001
+CB-12535,Claudia Bergmann,Corporate,South,4246.455499999999
+TH-21550,Tracy Hopkins,Home Office,East,4234.0960000000005
+BE-11335,Bill Eplett,Home Office,Central,4204.676
+JF-15565,Jill Fjeld,Consumer,Central,4198.3319999999985
+GH-14425,Gary Hwang,Consumer,West,4172.8460000000005
+RS-19765,Roland Schwarz,Corporate,East,4159.7699999999995
+MY-18295,Muhammed Yedwab,Corporate,Central,4152.696
+PM-19135,Peter McVee,Home Office,Central,4115.662
+SV-20785,Stewart Visinsky,Consumer,West,4105.305000000001
+DM-13345,Denise Monton,Corporate,South,4074.4719999999998
+FP-14320,Frank Preis,Consumer,West,4046.746000000001
+SP-20920,Susan Pistek,Consumer,West,3990.6890000000008
+CM-12715,Craig Molinari,Corporate,Central,3984.4523999999997
+MP-17965,Michael Paige,Corporate,East,3983.642
+SC-20305,Sean Christensen,Consumer,Central,3979.065000000001
+SJ-20125,Sanjit Jacobs,Home Office,East,3949.6560000000004
+LF-17185,Luke Foster,Consumer,South,3930.509
+PW-19240,Pierre Wener,Consumer,West,3922.415
+GA-14515,George Ashbrook,Consumer,West,3919.7760000000003
+KH-16630,Ken Heidel,Corporate,Central,3918.9660000000003
+CC-12220,Chris Cortes,Consumer,Central,3913.4179999999997
+DB-13555,Dorothy Badders,Corporate,South,3908.8028
+NP-18670,Nora Paige,Consumer,Central,3908.402
+KC-16540,Kelly Collister,Consumer,West,3908.262
+FC-14335,Fred Chung,Corporate,Central,3889.366
+BS-11380,Bill Stewart,Corporate,Central,3887.834
+JS-15880,John Stevenson,Consumer,West,3868.0199999999995
+RA-19885,Ruben Ausman,Corporate,West,3832.3140000000003
+AT-10735,Annie Thurman,Consumer,West,3831.8639999999996
+OT-18730,Olvera Toch,Consumer,West,3818.624
+RO-19780,Rose O'Brian,Consumer,South,3815.4780000000005
+MC-17845,Michael Chen,Consumer,South,3805.7140000000004
+MM-17920,Michael Moore,Consumer,West,3794.08
+CA-11965,Carol Adams,Corporate,South,3789.7227999999996
+MG-17650,Matthew Grinstein,Home Office,East,3785.2759999999994
+MD-17350,Maribeth Dona,Consumer,South,3766.3820000000005
+JK-15625,Jim Karlsson,Consumer,West,3760.0280000000007
+JK-16090,Juliana Krohn,Consumer,Central,3747.6679999999997
+FM-14290,Frank Merwin,Home Office,West,3736.1980000000003
+SC-20260,Scott Cohen,Corporate,West,3729.793
+HG-15025,Hunter Glantz,Consumer,Central,3690.2840000000006
+BP-11185,Ben Peterman,Corporate,West,3675.861
+LP-17095,Liz Preis,Consumer,South,3653.3990000000003
+CS-12400,Christopher Schild,Home Office,Central,3651.8585000000007
+EB-13705,Ed Braxton,Corporate,East,3644.9780000000005
+JP-15520,Jeremy Pistek,Consumer,West,3635.5940000000005
+SZ-20035,Sam Zeldin,Home Office,West,3625.329
+RH-19495,Rick Hansen,Consumer,Central,3621.376
+TB-21175,Thomas Boland,Corporate,Central,3589.296
+GM-14440,Gary McGarr,Consumer,West,3582.8200000000006
+DL-13495,Dionis Lloyd,Corporate,West,3539.322
+ES-14020,Erica Smith,Consumer,West,3510.4579999999996
+RW-19690,Robert Waldorf,Consumer,South,3495.6460000000006
+AG-10675,Anna Gayman,Consumer,Central,3489.0396
+ED-13885,Emily Ducich,Home Office,West,3484.920000000001
+PW-19030,Pauline Webber,Corporate,South,3454.916000000001
+SF-20200,Sarah Foster,Consumer,West,3422.7859999999996
+FC-14245,Frank Carlisle,Home Office,East,3418.7419999999997
+SH-19975,Sally Hughsby,Corporate,West,3406.8394999999996
+SG-20080,Sandra Glassco,Consumer,Central,3406.5809999999997
+TS-21655,Trudy Schmidt,Consumer,Central,3368.094
+SC-20020,Sam Craven,Consumer,Central,3362.9635999999996
+VP-21760,Victoria Pisteka,Corporate,West,3360.5260000000003
+DJ-13630,Doug Jacobs,Consumer,East,3356.398
+DV-13465,Dianna Vittorini,Consumer,West,3341.587
+SF-20965,Sylvia Foulston,Corporate,Central,3336.5350000000003
+DC-12850,Dan Campbell,Consumer,South,3336.168
+AP-10915,Arthur Prichep,Consumer,South,3323.556
+DK-13375,Dennis Kane,Consumer,East,3318.4860000000003
+KH-16330,Katharine Harms,Corporate,South,3312.864
+RF-19345,Randy Ferguson,Corporate,East,3309.15
+RR-19525,Rick Reed,Corporate,East,3302.262
+BD-11605,Brian Dahlen,Consumer,East,3288.4710000000005
+BS-11665,Brian Stugart,Consumer,East,3288.1099999999997
+RW-19630,Rob Williams,Corporate,Central,3279.746
+DL-12925,Daniel Lacy,Consumer,West,3272.2000000000003
+DK-12835,Damala Kotsonis,Corporate,West,3256.48
+AS-10090,Adam Shillingsburg,Consumer,South,3255.3099999999995
+JO-15145,Jack O'Briant,Corporate,East,3254.949
+AH-10075,Adam Hart,Corporate,East,3250.3370000000004
+HG-14965,Henry Goldwyn,Corporate,West,3247.642
+LC-16960,Lindsay Castell,Home Office,South,3246.6260000000007
+CT-11995,Carol Triggs,Consumer,Central,3241.898
+EB-13750,Edward Becker,Corporate,West,3236.3140000000008
+SR-20425,Sharelle Roach,Home Office,West,3233.481
+LW-16990,Lindsay Williams,Corporate,West,3230.308
+RS-19420,Ricardo Sperren,Corporate,West,3221.29
+AS-10285,Alejandro Savely,Corporate,West,3214.236
+MP-17470,Mark Packer,Home Office,East,3206.132
+CS-12355,Christine Sundaresam,Consumer,South,3202.162
+BT-11680,Brian Thompson,Consumer,East,3196.752
+DG-13300,Deirdre Greer,Corporate,East,3195.8179999999998
+JL-15505,Jeremy Lonsdale,Consumer,East,3173.874
+GM-14680,Greg Matthias,Consumer,West,3163.628
+JM-15250,Janet Martin,Consumer,South,3159.1220000000003
+CK-12205,Chloris Kastensmidt,Consumer,East,3154.8550000000005
+KB-16240,Karen Bern,Corporate,West,3152.6150000000002
+MS-17770,Maxwell Schwartz,Consumer,East,3144.678
+RD-19900,Ruben Dartt,Consumer,West,3133.9239999999995
+TN-21040,Tanja Norvell,Home Office,West,3130.221
+SN-20710,Steve Nguyen,Home Office,Central,3127.9592000000002
+SG-20605,Speros Goranitis,Consumer,East,3124.8320000000003
+KH-16360,Katherine Hughes,Consumer,East,3100.612
+PG-18820,Patrick Gardner,Consumer,West,3086.9069999999997
+EH-14125,Eugene Hildebrand,Home Office,Central,3082.653
+GM-14455,Gary Mitchum,Home Office,Central,3078.624
+EB-14110,Eugene Barchas,Consumer,East,3071.1260000000007
+MG-18145,Mike Gockenbach,Consumer,East,3061.5430000000006
+TG-21310,Toby Gnade,Consumer,West,3058.372
+KT-16465,Kean Takahito,Consumer,West,3057.1
+SS-20410,Shahid Shariari,Consumer,West,3056.807
+SL-20155,Sara Luxemburg,Home Office,South,3053.012000000001
+AS-10045,Aaron Smayling,Corporate,South,3050.6920000000005
+CA-12775,Cynthia Arntzen,Consumer,South,3041.5660000000003
+CS-11950,Carlos Soltero,Consumer,Central,3036.5469999999996
+LS-16975,Lindsay Shagiari,Home Office,West,2988.6740000000004
+MH-18025,Michelle Huthwaite,Consumer,West,2984.9480000000003
+FA-14230,Frank Atkinson,Corporate,West,2984.054
+DB-13120,David Bremer,Corporate,West,2973.0940000000005
+NS-18640,Noel Staavos,Corporate,Central,2964.822999999999
+TM-21010,Tamara Manning,Consumer,West,2955.2259999999997
+CK-12325,Christine Kargatis,Home Office,West,2945.321
+TH-21115,Thea Hudgings,Corporate,East,2942.772
+LT-17110,Liz Thompson,Consumer,West,2936.2519999999995
+BC-11125,Becky Castell,Home Office,West,2933.676
+JK-16120,Julie Kriz,Home Office,Central,2932.4840000000004
+SW-20455,Shaun Weien,Consumer,South,2921.544
+ML-17410,Maris LaWare,Consumer,East,2921.5
+RD-19585,Rob Dowd,Consumer,South,2912.8940000000002
+CY-12745,Craig Yedwab,Corporate,West,2900.026
+ND-18460,Neil Ducich,Corporate,South,2893.455
+MT-17815,Meg Tillman,Consumer,West,2890.1389999999997
+BF-11020,Barry Französisch,Corporate,Central,2888.506
+DS-13180,David Smith,Corporate,Central,2881.8128000000006
+PV-18985,Paul Van Hugh,Home Office,West,2876.046
+IM-15055,Ionia McGrath,Consumer,West,2872.63
+CC-12430,Chuck Clark,Home Office,Central,2870.0500000000006
+CC-12685,Craig Carroll,Consumer,South,2854.1150000000002
+AW-10930,Arthur Wiediger,Home Office,Central,2852.968
+EA-14035,Erin Ashbrook,Corporate,South,2846.7050000000004
+LS-16945,Linda Southworth,Corporate,East,2845.2699999999995
+DB-12970,Darren Budd,Corporate,West,2839.2272
+JM-16195,Justin MacKendrick,Consumer,West,2833.926
+CV-12295,Christina VanderZanden,Consumer,West,2830.628
+TS-21610,Troy Staebel,Consumer,West,2820.4240000000004
+GH-14410,Gary Hansen,Home Office,West,2819.467
+BG-11035,Barry Gonzalez,Consumer,South,2798.948
+TB-21625,Trudy Brown,Consumer,Central,2797.6679999999997
+RD-19660,Robert Dilbeck,Home Office,Central,2786.632
+JC-15775,John Castell,Consumer,Central,2772.055
+PF-19165,Philip Fox,Consumer,Central,2770.0
+EB-13870,Emily Burns,Consumer,West,2767.219
+CS-12250,Chris Selesnick,Corporate,South,2754.2160000000003
+MM-18055,Michelle Moray,Consumer,West,2749.8810000000003
+KB-16585,Ken Black,Corporate,Central,2744.742
+LL-16840,Lauren Leatherbury,Consumer,East,2741.204
+MC-17275,Marc Crier,Consumer,South,2725.982
+JL-15850,John Lucas,Consumer,East,2725.2560000000003
+ML-17395,Marina Lichtenstein,Corporate,West,2722.8429999999994
+JK-15370,Jay Kimmel,Consumer,West,2709.632
+JE-16165,Justin Ellison,Corporate,Central,2697.248
+BT-11530,Bradley Talbott,Home Office,West,2684.492
+BO-11350,Bill Overfelt,Corporate,West,2682.7279999999996
+FO-14305,Frank Olsen,Consumer,East,2678.438
+NH-18610,Nicole Hansen,Corporate,Central,2673.29
+RB-19435,Richard Bierner,Consumer,Central,2663.086
+EJ-14155,Eva Jacobs,Consumer,South,2656.691
+DK-13090,Dave Kipp,Consumer,West,2650.5569999999993
+CA-12265,Christina Anderson,Consumer,Central,2648.2872
+LC-17140,Logan Currie,Consumer,Central,2633.582
+RA-19285,Ralph Arnett,Consumer,East,2617.9059999999995
+KN-16390,Katherine Nockton,Corporate,West,2617.2719999999995
+SO-20335,Sean O'Donnell,Consumer,South,2602.5755
+SU-20665,Stephanie Ulpright,Home Office,South,2595.3640000000005
+HA-14920,Helen Andreada,Consumer,West,2584.1580000000004
+AG-10270,Alejandro Grove,Consumer,West,2582.898
+LC-16870,Lena Cacioppo,Consumer,West,2580.7039999999997
+SC-20695,Steve Chapman,Corporate,South,2576.408
+NS-18505,Neola Schneider,Consumer,Central,2575.8630000000003
+BT-11305,Beth Thompson,Home Office,West,2567.656
+EM-13810,Eleni McCrary,Corporate,West,2567.0099999999998
+MZ-17515,Mary Zewe,Corporate,West,2564.906
+BS-11755,Bruce Stewart,Consumer,West,2562.382
+DE-13255,Deanra Eno,Home Office,East,2550.874
+CC-12610,Corey Catlett,Corporate,East,2540.6310000000003
+AC-10615,Ann Chong,Corporate,East,2537.6859999999997
+CM-12160,Charles McCrossin,Consumer,Central,2533.314
+HF-14995,Herbert Flentye,Consumer,Central,2533.1640000000007
+FM-14380,Fred McMath,Consumer,West,2523.266
+JB-16045,Julia Barnett,Home Office,South,2518.1150000000002
+JS-16030,Joy Smith,Consumer,Central,2516.4939999999997
+DJ-13510,Don Jones,Corporate,South,2501.688
+AH-10465,Amy Hunt,Consumer,East,2495.3916
+PO-18865,Patrick O'Donnell,Consumer,Central,2493.2140000000004
+NZ-18565,Nick Zandusky,Home Office,East,2488.310000000001
+MN-17935,Michael Nguyen,Consumer,Central,2477.946
+BP-11290,Beth Paige,Consumer,Central,2475.157
+CC-12145,Charles Crestani,Consumer,West,2471.6500000000005
+NC-18340,Nat Carroll,Consumer,Central,2461.404
+FM-14215,Filia McAdams,Corporate,East,2456.638
+MH-17455,Mark Hamilton,Consumer,South,2456.1820000000002
+BS-11590,Brendan Sweed,Corporate,West,2454.9280000000003
+VM-21685,Valerie Mitchum,Home Office,East,2454.8660000000004
+GZ-14545,George Zrebassa,Corporate,East,2454.622
+MA-17995,Michelle Arnett,Home Office,East,2453.284
+BP-11095,Bart Pistole,Corporate,Central,2442.0440000000003
+MC-17590,Matt Collister,Corporate,East,2426.0669999999996
+TH-21100,Thea Hendricks,Consumer,West,2422.8239999999996
+MH-17290,Marc Harrigan,Home Office,West,2394.0249999999996
+DF-13135,David Flashing,Consumer,West,2390.534
+XP-21865,Xylona Preis,Consumer,West,2374.6579999999994
+CK-12595,Clytie Kelty,Consumer,East,2372.7500000000005
+JF-15415,Jennifer Ferguson,Consumer,East,2371.4480000000003
+CV-12805,Cynthia Voltz,Corporate,East,2370.3136
+NR-18550,Nick Radford,Consumer,Central,2367.2770000000005
+JG-15115,Jack Garza,Consumer,West,2358.676
+AG-10495,Andrew Gjertsen,Corporate,East,2356.8550000000005
+CL-12700,Craig Leslie,Home Office,Central,2353.586
+MG-17680,Maureen Gastineau,Home Office,East,2350.188
+RF-19735,Roland Fjeld,Consumer,Central,2341.2960000000003
+EM-13825,Elizabeth Moffitt,Corporate,Central,2339.5979999999995
+DB-13210,Dean Braden,Consumer,Central,2332.5769999999998
+CM-12235,Chris McAfee,Consumer,Central,2305.712
+MK-17905,Michael Kennedy,Corporate,East,2302.368
+LH-16900,Lena Hernandez,Consumer,East,2295.332
+KN-16705,Kristina Nunn,Home Office,West,2280.5800000000004
+JF-15190,Jamie Frazer,Consumer,West,2279.5860000000002
+FH-14350,Fred Harton,Consumer,West,2271.284
+CC-12670,Craig Carreira,Consumer,East,2269.7015
+BE-11410,Bobby Elias,Consumer,East,2261.438
+KM-16225,Kalyca Meade,Corporate,East,2260.9580000000005
+MC-17605,Matt Connell,Corporate,Central,2258.192
+JH-16180,Justin Hirsh,Consumer,West,2256.394
+MY-17380,Maribeth Yedwab,Corporate,West,2254.2849999999994
+KD-16615,Ken Dana,Corporate,West,2243.51
+TS-21505,Tony Sayre,Consumer,South,2243.274
+JG-15310,Jason Gross,Corporate,East,2240.58
+LW-16825,Laurel Workman,Corporate,South,2238.061
+AR-10405,Allen Rosenblatt,Corporate,East,2236.1279999999997
+GG-14650,Greg Guthrie,Corporate,South,2224.0
+NC-18415,Nathan Cano,Consumer,South,2218.9900000000002
+MC-18100,Mick Crebagga,Consumer,Central,2218.98
+DP-13105,Dave Poirier,Corporate,West,2215.002
+PF-19225,Phillip Flathmann,Consumer,West,2206.128
+MH-17785,Maya Herman,Corporate,East,2203.778
+JL-15235,Janet Lee,Consumer,Central,2203.7
+JR-16210,Justin Ritter,Corporate,East,2201.6859999999997
+EN-13780,Edward Nazzal,Consumer,East,2199.366
+TB-21280,Toby Braunhardt,Consumer,East,2198.4499999999994
+GW-14605,Giulietta Weimer,Consumer,West,2189.0190000000002
+BT-11395,Bill Tyler,Corporate,Central,2186.6130000000003
+PS-18760,Pamela Stobb,Consumer,West,2181.4790000000003
+SH-20395,Shahid Hopkins,Consumer,South,2180.718
+KN-16450,Kean Nguyen,Corporate,South,2171.962
+DB-12910,Daniel Byrd,Home Office,South,2171.599
+RP-19855,Roy Phan,Corporate,Central,2170.716000000001
+TS-21160,Theresa Swint,Corporate,East,2163.624
+HA-14905,Helen Abelman,Consumer,East,2163.2999999999997
+EJ-13720,Ed Jacobs,Consumer,West,2162.174
+NM-18520,Neoma Murray,Consumer,West,2161.9790000000003
+JD-15790,John Dryer,Consumer,Central,2152.3520000000003
+CR-12580,Clay Rozendal,Home Office,Central,2148.852
+DN-13690,Duane Noonan,Consumer,West,2139.7900000000004
+KC-16255,Karen Carlisle,Corporate,West,2120.9539999999997
+SH-20635,Stefanie Holloman,Corporate,South,2096.392
+LC-17050,Liz Carlisle,Consumer,West,2095.064
+RH-19600,Rob Haberlin,Consumer,South,2085.74
+TG-21640,Trudy Glocke,Consumer,West,2074.661
+ML-17755,Max Ludwig,Home Office,South,2071.914
+RB-19705,Roger Barcio,Home Office,West,2067.45
+TS-21430,Tom Stivers,Corporate,West,2054.14
+AF-10870,Art Ferguson,Consumer,Central,2052.9080000000004
+CD-11920,Carlos Daly,Consumer,West,2033.968
+NF-18595,Nicole Fjeld,Home Office,East,2031.472
+DJ-13420,Denny Joy,Corporate,South,2012.52
+VB-21745,Victoria Brennan,Corporate,South,2005.5959999999998
+HP-14815,Harold Pawlan,Home Office,Central,1990.314
+DB-13615,Doug Bickford,Consumer,West,1989.05
+PG-18895,Paul Gonzalez,Consumer,Central,1987.1640000000002
+NB-18655,Nona Balk,Corporate,Central,1972.5990000000002
+SW-20275,Scott Williamson,Consumer,South,1966.65
+LD-17005,Lisa DeCherney,Consumer,West,1961.934
+CB-12415,Christy Brittain,Consumer,East,1949.2
+TP-21565,Tracy Poddar,Corporate,West,1936.64
+JO-15280,Jas O'Carroll,Consumer,West,1934.272
+JF-15355,Jay Fein,Consumer,Central,1911.844
+ME-17725,Max Engle,Consumer,West,1908.4532000000002
+SV-20935,Susan Vittorini,Consumer,East,1903.4909999999995
+KD-16345,Katherine Ducich,Consumer,West,1888.964
+GD-14590,Giulietta Dortch,Corporate,East,1888.07
+SG-20470,Sheri Gordon,Consumer,East,1884.7980000000002
+LR-17035,Lisa Ryan,Corporate,East,1879.306
+SC-20440,Shaun Chance,Corporate,West,1874.998
+BG-11695,Brooke Gillingham,Corporate,East,1874.172
+SP-20650,Stephanie Phelps,Corporate,West,1872.4360000000001
+NG-18355,Nat Gilpin,Corporate,East,1869.58
+CD-12790,Cynthia Delaney,Home Office,West,1860.7320000000002
+SN-20560,Skye Norling,Home Office,West,1860.4180000000001
+PR-18880,Patrick Ryan,Consumer,West,1840.1779999999999
+AJ-10945,Ashley Jarboe,Consumer,South,1839.2400000000002
+PC-18745,Pamela Coakley,Corporate,West,1832.064
+EG-13900,Emily Grady,Consumer,East,1832.0200000000002
+PJ-19015,Pauline Johnson,Consumer,West,1824.234
+NC-18625,Noah Childs,Corporate,West,1821.742
+JM-15265,Janet Molinari,Corporate,East,1804.1460000000002
+JB-15400,Jennifer Braxton,Corporate,Central,1791.605
+AA-10480,Andrew Allen,Consumer,South,1790.5120000000002
+CC-12100,Chad Cunningham,Home Office,Central,1770.945
+DS-13030,Darrin Sayre,Home Office,West,1762.2130000000002
+MF-18250,Monica Federle,Corporate,West,1758.3000000000002
+AH-10030,Aaron Hawkins,Corporate,East,1744.6999999999998
+LH-17155,Logan Haushalter,Consumer,West,1739.6889999999999
+BW-11200,Ben Wallace,Consumer,South,1738.406
+VT-21700,Valerie Takahito,Home Office,East,1736.5960000000002
+AH-10120,Adrian Hane,Home Office,West,1735.5140000000001
+MV-18190,Mike Vittorini,Consumer,East,1734.5739999999998
+JM-15535,Jessica Myrick,Consumer,East,1733.443
+BE-11455,Brad Eason,Home Office,Central,1727.652
+DB-13405,Denny Blanton,Consumer,Central,1711.6919999999998
+JP-16135,Julie Prescott,Home Office,South,1707.7099999999998
+TZ-21580,Tracy Zic,Consumer,West,1707.2860000000003
+BP-11155,Becky Pak,Consumer,South,1697.8609999999999
+DK-12985,Darren Koutras,Consumer,South,1687.0400000000002
+MO-17800,Meg O'Connel,Home Office,East,1687.0269999999998
+RA-19945,Ryan Akin,Consumer,West,1686.9225000000001
+KE-16420,Katrina Edelman,Corporate,South,1686.7312000000002
+CA-12055,Cathy Armstrong,Home Office,Central,1679.7240000000002
+CM-11815,Candace McMahon,Corporate,Central,1673.8880000000001
+JP-15460,Jennifer Patt,Corporate,East,1669.1349999999998
+CM-12115,Chad McGuire,Consumer,East,1661.6100000000001
+CC-12475,Cindy Chapman,Consumer,East,1659.438
+EB-13975,Erica Bern,Corporate,West,1643.255
+AP-10720,Anne Pryor,Home Office,East,1638.5539999999999
+AZ-10750,Annie Zypern,Consumer,East,1622.018
+MS-17710,Maurice Satty,Consumer,West,1613.402
+TB-21250,Tim Brockman,Consumer,East,1602.3760000000002
+CR-12730,Craig Reiter,Consumer,East,1600.5500000000002
+AH-10195,Alan Haines,Corporate,South,1587.452
+BF-11215,Benjamin Farhat,Home Office,West,1585.1619999999998
+CK-12760,Cyma Kinney,Corporate,East,1582.109
+MC-18130,Mike Caudle,Corporate,South,1581.9980000000003
+JL-15175,James Lanier,Home Office,South,1571.523
+KB-16315,Karl Braun,Consumer,Central,1569.4640000000004
+GB-14530,George Bell,Corporate,East,1568.44
+ON-18715,Odella Nelson,Corporate,Central,1567.52
+MV-17485,Mark Van Huff,Consumer,South,1560.05
+MB-17305,Maria Bertelson,Consumer,East,1548.7020000000002
+BD-11620,Brian DeCherney,Consumer,West,1538.11
+CH-12070,Cathy Hwang,Home Office,South,1537.236
+BD-11725,Bruce Degenhardt,Consumer,South,1526.5
+BV-11245,Benjamin Venier,Corporate,Central,1523.273
+KA-16525,Kelly Andreada,Consumer,West,1519.5060000000003
+AB-10600,Ann Blume,Corporate,West,1515.8619999999999
+JG-15805,John Grady,Corporate,East,1507.018
+DL-12865,Dan Lawera,Consumer,East,1503.112
+ZD-21925,Zuschuss Donatelli,Consumer,West,1493.9440000000002
+CM-12190,Charlotte Melton,Consumer,East,1475.144
+LE-16810,Laurel Elliston,Consumer,West,1469.4500000000003
+TB-21055,Ted Butterfield,Consumer,East,1467.881
+PN-18775,Parhena Norris,Home Office,East,1467.152
+RK-19300,Ralph Kennedy,Consumer,East,1460.192
+BN-11515,Bradley Nguyen,Consumer,West,1459.3440000000005
+DL-13315,Delfina Latchford,Consumer,East,1458.258
+PB-19150,Philip Brown,Consumer,West,1456.95
+AG-10525,Andy Gerbode,Corporate,South,1455.038
+RM-19375,Raymond Messe,Consumer,Central,1453.474
+PK-18910,Paul Knutson,Home Office,East,1441.152
+TD-20995,Tamara Dahlen,Consumer,East,1434.548
+JW-16075,Julia West,Consumer,East,1428.731
+MB-18085,Mick Brown,Consumer,East,1428.231
+TT-21220,Thomas Thornton,Consumer,Central,1427.044
+CA-12310,Christine Abelman,Corporate,East,1421.954
+RD-19720,Roger Demir,Consumer,South,1419.737
+NL-18310,Nancy Lomonaco,Home Office,West,1418.09
+JS-15595,Jill Stevenson,Corporate,West,1417.654
+PM-18940,Paul MacIntyre,Consumer,Central,1405.4019999999998
+GA-14725,Guy Armstrong,Consumer,East,1398.3820000000003
+CR-12820,Cyra Reiten,Home Office,East,1397.8724
+NG-18430,Nathan Gelder,Consumer,East,1395.938
+JE-15475,Jeremy Ellison,Consumer,East,1388.682
+TB-21595,Troy Blackwell,Consumer,Central,1387.5590000000002
+FG-14260,Frank Gastineau,Home Office,West,1383.1440000000002
+DM-13525,Don Miller,Corporate,Central,1376.7920000000001
+GH-14485,Gene Hale,Corporate,Central,1361.2440000000001
+SB-20170,Sarah Bern,Consumer,East,1348.0199999999998
+LM-17065,Liz MacKendrick,Consumer,East,1346.774
+MG-17695,Maureen Gnade,Consumer,East,1342.282
+SJ-20215,Sarah Jordon,Consumer,Central,1341.036
+BM-11785,Bryan Mills,Consumer,East,1338.8419999999999
+BF-11005,Barry Franz,Home Office,West,1333.8799999999999
+SS-20140,Saphhira Shifley,Corporate,East,1324.0280000000002
+DM-12955,Dario Medina,Corporate,Central,1322.0340000000003
+MT-18070,Michelle Tran,Home Office,West,1319.4498
+SJ-20500,Shirley Jackson,Consumer,Central,1318.7759999999998
+MM-17260,Magdelene Morse,Consumer,East,1314.023
+SP-20545,Sibella Parks,Corporate,East,1306.086
+MC-17575,Matt Collins,Consumer,East,1303.893
+EK-13795,Eileen Kiefer,Home Office,West,1303.4779999999998
+Co-12640,Corey-Lock,Consumer,East,1300.076
+DO-13435,Denny Ordway,Consumer,South,1300.0315000000003
+HR-14770,Hallie Redmond,Home Office,West,1299.288
+GR-14560,Georgia Rosenberg,Corporate,West,1284.38
+CS-11845,Cari Sayre,Corporate,West,1278.954
+PS-18970,Paul Stevenson,Home Office,Central,1278.639
+SV-20815,Stuart Van,Corporate,Central,1271.0900000000001
+DO-13645,Doug O'Connell,Consumer,West,1267.3159999999998
+CL-11890,Carl Ludwig,Consumer,East,1262.014
+LW-17125,Liz Willingham,Consumer,East,1259.0399999999997
+ME-18010,Michelle Ellison,Corporate,West,1256.9439999999997
+GM-14500,Gene McClure,Consumer,East,1255.6819999999998
+SC-20680,Steve Carroll,Home Office,South,1254.64
+MH-17620,Matt Hagelstein,Corporate,West,1252.8
+ER-13855,Elpida Rittenbach,Corporate,Central,1245.788
+TC-21475,Tony Chapman,Home Office,South,1244.976
+JW-15955,Joni Wasserman,Consumer,West,1244.086
+MG-17875,Michael Grace,Home Office,East,1242.8329999999999
+NP-18685,Nora Pelletier,Home Office,East,1228.698
+PJ-18835,Patrick Jones,Corporate,South,1220.0900000000004
+EH-14005,Erica Hernandez,Home Office,West,1219.53
+JL-15130,Jack Lebron,Consumer,Central,1214.956
+CD-12280,Christina DeMoss,Consumer,West,1205.584
+MD-17860,Michael Dominguez,Corporate,Central,1204.9099999999999
+DW-13585,Dorothy Wardle,Corporate,East,1204.854
+EB-14170,Evan Bailliet,Consumer,South,1186.326
+BP-11230,Benjamin Patterson,Consumer,West,1181.4900000000002
+DC-13285,Debra Catini,Consumer,Central,1174.618
+AT-10435,Alyssa Tate,Home Office,West,1171.814
+JR-15670,Jim Radford,Consumer,East,1156.658
+DB-13660,Duane Benoit,Consumer,East,1155.202
+CG-12520,Claire Gute,Consumer,South,1148.7800000000002
+KC-16675,Kimberly Carter,Corporate,West,1146.05
+RD-19810,Ross DeVincentis,Home Office,West,1137.616
+CW-11905,Carl Weiss,Home Office,Central,1136.592
+JS-15685,Jim Sink,Corporate,West,1131.0639999999999
+DV-13045,Darrin Van Huff,Corporate,West,1119.4830000000002
+AB-10165,Alan Barnes,Consumer,West,1113.838
+TM-21490,Tony Molinari,Consumer,Central,1094.6779999999999
+JO-15550,Jesus Ocampo,Home Office,East,1090.8380000000002
+SW-20245,Scot Wooten,Consumer,West,1085.078
+JF-15490,Jeremy Farry,Consumer,West,1082.9180000000001
+DB-13360,Dennis Bolton,Home Office,East,1081.466
+DW-13195,David Wiener,Corporate,Central,1080.751
+CS-12490,Cindy Schnelling,Corporate,Central,1077.2285
+PC-19000,Pauline Chand,Home Office,West,1061.488
+DP-13165,David Philippe,Consumer,East,1058.616
+JC-15385,Jenna Caffey,Consumer,West,1058.1080000000002
+PO-19195,Phillina Ober,Home Office,Central,1056.8580000000002
+AA-10375,Allen Armold,Consumer,West,1056.39
+VS-21820,Vivek Sundaresam,Consumer,West,1055.981
+AR-10345,Alex Russell,Corporate,East,1055.694
+DP-13000,Darren Powers,Consumer,Central,1050.6360000000002
+DH-13675,Duane Huffman,Home Office,East,1043.096
+SM-20905,Susan MacKendrick,Consumer,East,1043.0410000000002
+EM-14095,Eudokia Martin,Corporate,West,1041.042
+TC-21145,Theresa Coyne,Corporate,East,1038.2600000000002
+MK-18160,Mike Kennedy,Consumer,South,1031.602
+TH-21235,Tiffany House,Corporate,Central,1022.201
+SW-20350,Sean Wendt,Home Office,Central,1019.0439999999999
+LS-17200,Luke Schmidt,Corporate,Central,1010.2560000000001
+RB-19330,Randy Bradley,Consumer,East,1008.1959999999999
+LS-17245,Lynn Smith,Consumer,Central,1008.1359999999999
+BG-11740,Bruce Geld,Consumer,East,1006.356
+VP-21730,Victor Preis,Home Office,West,993.9019999999999
+KB-16600,Ken Brennan,Corporate,Central,983.9220000000001
+BP-11050,Barry Pond,Corporate,East,983.4199999999998
+TS-21340,Toby Swindell,Consumer,Central,974.782
+RD-19930,Russell D'Ascenzo,Consumer,Central,970.942
+AB-10150,Aimee Bixby,Consumer,East,966.71
+RC-19825,Roy Collins,Consumer,Central,966.4089999999999
+SS-20875,Sung Shariari,Consumer,Central,964.6360000000001
+JH-15910,Jonathan Howell,Consumer,West,959.4770000000001
+JF-15295,Jason Fortune-,Consumer,West,955.124
+RP-19270,Rachel Payne,Corporate,West,954.6451999999999
+BS-11800,Bryan Spruell,Home Office,East,949.4300000000002
+RF-19840,Roy Französisch,Consumer,East,945.2219999999999
+EB-13930,Eric Barreto,Consumer,West,944.6000000000001
+MF-17665,Maureen Fritzler,Corporate,East,937.039
+EM-13960,Eric Murdock,Consumer,East,933.704
+AC-10420,Alyssa Crouse,Corporate,West,925.8
+EH-14185,Evan Henry,Consumer,South,923.8839999999999
+MO-17500,Mary O'Rourke,Consumer,East,922.487
+AB-10255,Alejandro Ballentine,Home Office,East,914.532
+KB-16405,Katrina Bavinger,Home Office,West,908.821
+CG-12040,Catherine Glotzbach,Home Office,East,904.468
+SC-20575,Sonia Cooley,Consumer,Central,902.7280000000001
+JB-15925,Joni Blumstein,Consumer,East,900.5520000000001
+HZ-14950,Henia Zydlo,Consumer,East,886.52
+AB-10015,Aaron Bergman,Consumer,West,886.156
+RC-19960,Ryan Crowe,Consumer,East,885.752
+CS-12130,Chad Sievert,Consumer,West,884.64
+HE-14800,Harold Engle,Corporate,Central,883.532
+SK-19990,Sally Knutson,Consumer,East,883.409
+RE-19450,Richard Eichhorn,Consumer,Central,876.696
+JM-15655,Jim Mitchum,Corporate,East,864.9469999999999
+JR-15700,Jocasta Rupert,Consumer,South,863.88
+AF-10885,Art Foster,Consumer,South,861.5649999999999
+JC-16105,Julie Creighton,Corporate,South,858.576
+MS-17980,Michael Stewart,Corporate,Central,855.1160000000001
+VF-21715,Vicky Freymann,Home Office,Central,847.944
+VG-21790,Vivek Gonzalez,Consumer,West,846.0100000000002
+CS-12175,Charles Sheldon,Corporate,South,844.4580000000001
+TB-21355,Todd Boyes,Corporate,East,834.328
+AS-10630,Ann Steele,Home Office,Central,833.3979999999998
+EH-13990,Erica Hackney,Consumer,South,825.9499999999999
+TB-21190,Thomas Brumley,Home Office,South,816.174
+AM-10360,Alice McCarthy,Corporate,Central,814.0120000000001
+BM-11575,Brendan Murry,Corporate,East,808.162
+DK-13150,David Kendrick,Corporate,Central,797.832
+MC-17635,Matthew Clasen,Corporate,Central,795.1540000000001
+BF-11275,Beth Fritzler,Corporate,West,791.9899999999999
+HG-14845,Harry Greene,Consumer,South,785.628
+MG-17890,Michael Granlund,Home Office,East,776.384
+MM-18280,Muhammed MacIntyre,Corporate,Central,775.414
+SF-20065,Sandra Flanagan,Consumer,East,763.546
+SW-20755,Steven Ward,Corporate,East,758.696
+LP-17080,Liz Pelletier,Consumer,West,756.6060000000001
+Dl-13600,Dorris liebe,Corporate,Central,755.602
+IG-15085,Ivan Gibson,Consumer,West,744.5740000000001
+BB-10990,Barry Blumstein,Corporate,West,744.34
+TC-21535,Tracy Collins,Home Office,South,742.558
+ML-18040,Michelle Lonsdale,Corporate,West,742.082
+RH-19555,Ritsa Hightower,Consumer,South,740.382
+PB-18805,Patrick Bzostek,Home Office,West,740.356
+AH-10585,Angele Hood,Consumer,Central,738.5039999999999
+HM-14980,Henry MacAllister,Consumer,East,736.276
+PH-18790,Patricia Hirasaki,Home Office,South,729.648
+PA-19060,Pete Armstrong,Home Office,Central,729.4079999999999
+JJ-15445,Jennifer Jackson,Consumer,West,709.1780000000001
+JD-16060,Julia Dunbar,Consumer,West,695.4420000000001
+PB-19105,Peter Bühler,Consumer,Central,688.324
+EH-13945,Eric Hoffmann,Consumer,West,684.171
+TR-21325,Toby Ritter,Consumer,East,675.942
+AG-10330,Alex Grayson,Consumer,West,660.972
+BK-11260,Berenike Kampe,Consumer,East,659.1379999999999
+BD-11770,Bryan Davis,Consumer,Central,658.466
+AC-10660,Anna Chung,Consumer,Central,657.316
+AW-10840,Anthony Witt,Consumer,Central,649.3760000000001
+LO-17170,Lori Olson,Corporate,West,644.3499999999999
+JB-16000,Joy Bell-,Consumer,Central,644.1188000000002
+CD-11980,Carol Darley,Consumer,Central,639.766
+MR-17545,Mathew Reese,Home Office,East,639.178
+AJ-10960,Astrea Jones,Consumer,East,629.2479999999999
+RR-19315,Ralph Ritter,Consumer,West,615.9320000000001
+SS-20515,Shirley Schmidt,Home Office,South,613.4000000000001
+BT-11440,Bobby Trafton,Consumer,West,603.876
+BF-10975,Barbara Fisher,Corporate,South,599.798
+MZ-17335,Maria Zettner,Home Office,West,593.6060000000001
+DL-13330,Denise Leinenbach,Consumer,West,585.0200000000001
+AS-10240,Alan Shonely,Consumer,South,584.608
+BD-11635,Brian Derr,Consumer,South,582.646
+NK-18490,Neil Knudson,Home Office,West,572.048
+CM-11935,Carlos Meador,Consumer,South,565.392
+CS-12460,Chuck Sachs,Consumer,South,550.644
+CS-11860,Cari Schnelling,Consumer,South,537.632
+JH-15820,John Huston,Consumer,East,528.91
+RB-19570,Rob Beeghly,Consumer,Central,528.5459999999999
+AY-10555,Andy Yotov,Corporate,West,497.0139999999999
+CR-12625,Corey Roper,Home Office,East,475.90000000000003
+MS-17530,MaryBeth Skach,Consumer,West,475.65599999999995
+JS-15940,Joni Sundaresam,Home Office,Central,469.169
+EC-14050,Erin Creighton,Consumer,East,461.914
+KM-16660,Khloe Miller,Consumer,South,453.53799999999995
+KW-16570,Kelly Williams,Consumer,South,449.09600000000006
+TT-21265,Tim Taslimi,Corporate,West,439.5
+ST-20530,Shui Tom,Consumer,East,433.34000000000003
+VG-21805,Vivek Grady,Corporate,South,427.37199999999996
+SS-20590,Sonia Sunley,Consumer,West,418.49
+BT-11485,Brad Thomas,Home Office,East,415.19599999999997
+MH-17440,Mark Haberlin,Corporate,East,400.016
+BW-11065,Barry Weirich,Consumer,South,385.516
+JD-16015,Joy Daniels,Consumer,Central,385.43
+JK-15325,Jason Klamczynski,Corporate,Central,383.81199999999995
+VM-21835,Vivian Mathis,Consumer,East,380.69
+NF-18475,Neil Französisch,Home Office,Central,377.16200000000003
+MS-17830,Melanie Seite,Consumer,Central,370.348
+LS-17230,Lycoris Saunders,Consumer,East,368.88
+AG-10300,Aleksandra Gannaway,Corporate,West,367.548
+EM-14200,Evan Minnotte,Home Office,South,366.822
+HJ-14875,Heather Jas,Home Office,South,358.1
+DW-13540,Don Weiss,Consumer,West,344.08
+LT-16765,Larry Tron,Consumer,West,329.876
+BD-11560,Brendan Dodson,Home Office,West,320.54
+LH-17020,Lisa Hazard,Consumer,East,318.2389999999999
+JH-15430,Jennifer Halladay,Consumer,South,309.281
+JM-15580,Jill Matthias,Consumer,South,303.948
+CM-12445,Chuck Magee,Consumer,West,287.99
+LH-16750,Larry Hughes,Consumer,South,287.426
+SC-20845,Sung Chung,Consumer,Central,280.632
+SC-20800,Stuart Calhoun,Consumer,Central,279.256
+NB-18580,Nicole Brennan,Corporate,East,273.87199999999996
+BF-11080,Bart Folk,Consumer,East,272.95
+DD-13570,Dorothy Dickinson,Consumer,Central,269.54200000000003
+BN-11470,Brad Norvell,Corporate,South,265.296
+AR-10510,Andrew Roberts,Consumer,East,264.864
+HD-14785,Harold Dahlen,Home Office,East,251.35999999999999
+SM-20005,Sally Matthias,Consumer,East,244.49399999999997
+PL-18925,Paul Lucas,Home Office,Central,239.481
+GP-14740,Guy Phonely,Corporate,East,236.52999999999997
+EM-14065,Erin Mull,Consumer,East,228.99
+GT-14755,Guy Thornton,Consumer,Central,226.43599999999998
+RB-19645,Robert Barroso,Corporate,West,221.084
+HH-15010,Hilary Holden,Corporate,West,218.668
+AG-10390,Allen Goldenen,Consumer,East,200.945
+JJ-15760,Joel Jenkins,Home Office,South,195.0
+AG-10765,Anthony Garverick,Home Office,East,170.58399999999997
+ML-18265,Muhammed Lee,Consumer,West,162.23200000000003
+AO-10810,Anthony O'Donnell,Corporate,West,161.28
+PT-19090,Pete Takahito,Consumer,Central,160.572
+DA-13450,Dianna Arnett,Home Office,Central,156.76
+MO-17950,Michael Oakman,Consumer,Central,154.288
+GH-14665,Greg Hansen,Consumer,Central,146.9408
+PB-19210,Phillip Breyer,Corporate,Central,132.738
+BO-11425,Bobby Odegard,Consumer,South,130.83
+EL-13735,Ed Ludwig,Home Office,East,124.28
+CC-12550,Clay Cheatham,Consumer,West,113.832
+RM-19750,Roland Murray,Consumer,East,98.35
+KS-16300,Karen Seio,Corporate,West,88.47200000000001
+AR-10570,Anemone Ratner,Consumer,South,88.15
+FW-14395,Fred Wasserman,Corporate,South,79.75
+JC-15340,Jasper Cacioppo,Consumer,West,71.263
+AS-10135,Adrian Shami,Home Office,East,58.82
+LB-16735,Larry Blacks,Consumer,Central,50.188
+RE-19405,Ricardo Emerson,Consumer,East,48.36
+SG-20890,Susan Gilcrest,Corporate,Central,47.946000000000005
+RS-19870,Roy Skaria,Home Office,Central,22.328
+MG-18205,Mitch Gastineau,Corporate,South,16.739
+CJ-11875,Carl Jackson,Corporate,East,16.52
+LD-16855,Lela Donovan,Corporate,Central,5.304
+TS-21085,Thais Sissman,Consumer,West,4.833
